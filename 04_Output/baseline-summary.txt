@@ -1,0 +1,11 @@
+Baseline input summary
+Records processed: 24
+Valid records: 24
+Rejected records: 0
+Threshold result WITHIN: 11
+Threshold result OUT: 13
+
+Interpretation:
+- VALID means required fields and documented constraints passed.
+- OUT means value is greater than its row threshold; it is not automatically a data-quality failure.
+- WITHIN means value is less than or equal to its row threshold.

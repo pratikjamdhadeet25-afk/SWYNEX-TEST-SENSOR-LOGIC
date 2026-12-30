@@ -1,0 +1,3 @@
+Input processed. Accepted=24; Rejected=0
+Output: 04_Output/tested-sensor-results.csv
+Rejected details: 04_Output/rejected-records.txt

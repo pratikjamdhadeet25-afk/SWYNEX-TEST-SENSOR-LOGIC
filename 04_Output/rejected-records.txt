@@ -1,0 +1,1 @@
+No rejected records in supplied 24-row baseline input.
